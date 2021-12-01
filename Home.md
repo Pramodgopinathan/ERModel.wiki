@@ -1,7 +1,7 @@
-# Database Design for a company Organization
+# Database Design for an Organization
 
 # Abstract 
-An entity relationship diagram (ERD), also known as an entity relationship model, is a graphical representation that depicts relationships among people, objects, places, concepts or events within an information technology (IT) system. We have to design database design for a Organization as per the requirement.
+An entity relationship diagram (ERD), also known as an entity relationship model, is a graphical representation that depicts relationships among people, objects, places, concepts or events within an information technology (IT) system. We have to design database design for an Organization as per the requirement.
 
 # ERD
 
